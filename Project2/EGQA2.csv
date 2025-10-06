@@ -1,0 +1,5 @@
+Test #,Build #,Category,Test Case,Expected Result,Actual Result,Repeatable?,Blocker?,Test Owner
+1,10/15/24,Game,Turn Change,When time runs out move to next phase of turn,Turn end when time runs out,yes,no,Robert Stevenson
+2,10/15/24,Game,Turn Timer,Some kind of noise or notification when turn is about to end,Turn ends without notice,yes,no,Robert Stevenson
+3,10/15/24,Game,Turn Length,Turn length lasts longer or adds more time when changing phase,Shared time for turn,yes,no,Robert Stevenson
+4,10/15/24,Game,Screen Shake,Less screen shake when taking damage,Screen shakes too much,yes,no,Robert Stevenson

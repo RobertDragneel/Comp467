@@ -1,0 +1,4 @@
+Test #,Build #,Category,Test Case,Expected Result,Actual Result,Repeatable?,Blocker?,Test Owner
+1,10/22/2024,Game,Cannot read cards in graveyard,Able to see the card information,Card information too small to read on some cards,yes,no,Robert Stevenson
+2,10/22/2024,Sound,Defeat sound repeats,Sound plays once,Sound plays twice,yes,no,Robert Stevenson
+3,10/22/2024,Game,Knowing enemy gold,Knowing enemy gold would help some cases,Don't know how much gold enemy has,yes,no,Robert Stevenson

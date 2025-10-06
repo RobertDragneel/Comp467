@@ -1,0 +1,138 @@
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --insert EGQA1.csv --collection Collection1
+File inserted
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --insert EGQA2.csv --collection Collection1
+File inserted
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --insert EGQA3.csv --collection Collection1
+File inserted
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --insert EG4-DBDump_Fall2024.csv --collection Collection2
+File inserted
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --find --collection Both --user 'Robert Stevenson'
+   Test #     Build #   Category                                          Test Case                                    Expected Result                                      Actual Result Repeatable? Blocker?        Test Owner
+0       1   10/8/2024         UI  Cards are difficult to read in both your hand ...                                                N/A                                                N/A         N/A      N/A  Robert Stevenson
+1       2   10/8/2024         UI  When accepting deck builder tutorial, Luna cov...                                                N/A                                                N/A         N/A      N/A  Robert Stevenson
+2       3   10/8/2024  Main Page  Buttons to go back from Adventure and go home ...                            To go back to home page                                 Stuck in adventure         Yes      Yes  Robert Stevenson
+3       4   10/8/2024         UI                          Name change doesn't apply           Name change to apply to UI when in arena                          Name is still default one         Yes       No  Robert Stevenson
+4       5   10/8/2024      Login                          Name change doesn't apply         Name change to apply to UI when logging in                          Name is still default one         Yes       No  Robert Stevenson
+6       7   10/8/2024  Text Chat  Copying and pasting a million words locks free...                  To not allow large amount of text                                 Allows and freezes         Yes      Yes  Robert Stevenson
+7       8   10/8/2024  Main Page                 X button in settings does not work                                 Exit Settings page                           Settings page stays open         Yes       No  Robert Stevenson
+8       9   10/8/2024  Main Page  X button in text area of friend tab does not work                            Clear text in text area                                       Text remains         Yes       No  Robert Stevenson
+9      10   10/8/2024  Main Page  Copy & Paste million words into text area of f...                                    Character Limit                                 Pastes and freezes         Yes      Yes  Robert Stevenson
+10     11   10/8/2024         UI                      Deck size number seems blurry                                                N/A                                                N/A         N/A      N/A  Robert Stevenson
+11     12   10/8/2024   Gameplay           Champion has death effect to deal damage  Game should pause until it is resolved as it b...  They can continue their turn while death effec...         N/A      N/A  Robert Stevenson
+12     13   10/8/2024   Gameplay  Card history during match does not say what ca...  Could be more descriptive to follow what happe...                                                N/A         N/A      N/A  Robert Stevenson
+13     14   10/8/2024         UI  Hard to see health amount when bar reduced pas...                                                N/A                                                N/A         N/A      N/A  Robert Stevenson
+14      1    10/15/24       Game                                        Turn Change      When time runs out move to next phase of turn                        Turn end when time runs out         yes       no  Robert Stevenson
+15      2    10/15/24       Game                                         Turn Timer  Some kind of noise or notification when turn i...                           Turn ends without notice         yes       no  Robert Stevenson
+16      3    10/15/24       Game                                        Turn Length  Turn length lasts longer or adds more time whe...                               Shared time for turn         yes       no  Robert Stevenson
+17      4    10/15/24       Game                                       Screen Shake               Less screen shake when taking damage                             Screen shakes too much         yes       no  Robert Stevenson
+18      1  10/22/2024       Game                     Cannot read cards in graveyard                   Able to see the card information   Card information too small to read on some cards         yes       no  Robert Stevenson
+19      2  10/22/2024      Sound                               Defeat sound repeats                                   Sound plays once                                  Sound plays twice         yes       no  Robert Stevenson
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --find --collection Both --repeatable
+     Test #     Build #   Category                                          Test Case                                    Expected Result                                      Actual Result Repeatable? Blocker?        Test Owner
+2         3   10/8/2024  Main Page  Buttons to go back from Adventure and go home ...                            To go back to home page                                 Stuck in adventure         Yes      Yes  Robert Stevenson
+3         4   10/8/2024         UI                          Name change doesn't apply           Name change to apply to UI when in arena                          Name is still default one         Yes       No  Robert Stevenson
+4         5   10/8/2024      Login                          Name change doesn't apply         Name change to apply to UI when logging in                          Name is still default one         Yes       No  Robert Stevenson
+5         6   10/8/2024         UI  Starting animation that plays when starting a ...                                 Texture not broken                             Texture has holes and          Yes       No  Robert Stevenson
+6         7   10/8/2024  Text Chat  Copying and pasting a million words locks free...                  To not allow large amount of text                                 Allows and freezes         Yes      Yes  Robert Stevenson
+...     ...         ...        ...                                                ...                                                ...                                                ...         ...      ...               ...
+1590      3  10/13/2024      Login                   Unable to search through wallets  text that I'm typing to appear in the wallet s...                                            nothing         yes       no     Dakota Wagner
+1591      4  10/13/2024  Main Page            Open main menu after declining tutorial                                 remember my answer      asks me every time if I want to play tutorial         yes       no     Dakota Wagner
+1592      5  10/13/2024      Login                                     Reloading page  Remember that I logged in literally 30 seconds...                makes me re-login every single time         yes       no     Dakota Wagner
+1593      1  10/15/2024       Game          Does not let me change my camera settings                  I want to change my Orthographics  Game wont let me check the Orthographics checkbox         Yes       No      Nathan Wahba
+1595      3  10/15/2024       Menu  Does not let you save after clicking default s...  I wanted to save the sound settings after pres...  The Sound automatically went up after clicking...         Yes       No      Nathan Wahba
+
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --find --collection Both --blocker
+     Test #     Build #                 Category                                          Test Case                                    Expected Result                                      Actual Result Repeatable? Blocker?        Test Owner
+2         3   10/8/2024                Main Page  Buttons to go back from Adventure and go home ...                            To go back to home page                                 Stuck in adventure         Yes      Yes  Robert Stevenson
+6         7   10/8/2024                Text Chat  Copying and pasting a million words locks free...                  To not allow large amount of text                                 Allows and freezes         Yes      Yes  Robert Stevenson
+9        10   10/8/2024                Main Page  Copy & Paste million words into text area of f...                                    Character Limit                                 Pastes and freezes         Yes      Yes  Robert Stevenson
+1         2     3/19/24  Adventure Select Screen  User clicked on the Adventures button from the...  User is able to click on the icons and buttons...  Nothing happens when user clicks on the Back b...         Yes      Yes   Yana Zaynullina
+2         3     3/19/24  Adventure Select Screen  User clicked on the Adventures button from the...  User is able to click on the icons and buttons...  Nothing happens when user clicks on the Play b...         Yes      Yes   Yana Zaynullina
+...     ...         ...                      ...                                                ...                                                ...                                                ...         ...      ...               ...
+1581      3  10/14/2024             Deck Builder  The Deck Builder doesnâ€™t allow saving a newl...  Newly created deck should be saved and visible...  Deck is not saved, and there is no error messa...         Yes      Yes            Matteo
+1582      4  10/14/2024        Arena/Matchmaking  When attempting to join an arena match, the ma...  Matchmaking should successfully find an oppone...  Queue remains stuck for over 5 minutes without...         Yes      Yes           Shervin
+1586      3         N/A         Adventure Select                   Verify home button functionality  User should be able to go to home page when th...  I clicked on Adventure icon. Then I am pressin...          NO      YES    Dhruv Vagadiya
+1587      4         N/A                Adventure                   Verify Play button functionality  User should be able to start the game if they ...  User was not able to start game also no alert ...          NO      YES    Dhruv Vagadiya
+1594      2  10/15/2024                     Menu              Cant go back after pressing adventure  I want to go to the main menu but button wont ...   Everytime I click the back arrow nothing happens          No      Yes      Nathan Wahba
+
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --find --collection Both --date '10/8/2024'
+     Test #    Build #   Category                                          Test Case                                    Expected Result                                      Actual Result Repeatable? Blocker?        Test Owner
+0         1  10/8/2024         UI  Cards are difficult to read in both your hand ...                                                N/A                                                N/A         N/A      N/A  Robert Stevenson
+1         2  10/8/2024         UI  When accepting deck builder tutorial, Luna cov...                                                N/A                                                N/A         N/A      N/A  Robert Stevenson
+2         3  10/8/2024  Main Page  Buttons to go back from Adventure and go home ...                            To go back to home page                                 Stuck in adventure         Yes      Yes  Robert Stevenson
+3         4  10/8/2024         UI                          Name change doesn't apply           Name change to apply to UI when in arena                          Name is still default one         Yes       No  Robert Stevenson
+4         5  10/8/2024      Login                          Name change doesn't apply         Name change to apply to UI when logging in                          Name is still default one         Yes       No  Robert Stevenson
+...     ...        ...        ...                                                ...                                                ...                                                ...         ...      ...               ...
+1345      2  10/8/2024  Main Page           Tutorial text overlays with menu options                 To have tutorial text on the right                        Text on the left overlaying          No       No    Shawn Takhirov
+1346      3  10/8/2024       Game          Opened tutorial but there was no tutorial                            For a tutorial to start                              There was no tutorial         Yes       No    Shawn Takhirov
+1360      1  10/8/2024       Game            does not let you attack in the tutorial         I was suppose to attack the oppenents card  I clicked the oppenents card to attack and not...         Yes       No      Nathan Wahba
+1361      2  10/8/2024       Game             cant save changes for settings in game  I want to lower the volume when I'm playing th...  I move the slider for the volume but nothing h...         Yes       No      Nathan Wahba
+
+[85 rows x 9 columns]
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --find --collection Collection2 --user 'Matthew Bellman' --select first
+Test #                                                             1
+Build #                                                    10/8/2024
+Category                                                       Login
+Test Case                     Login page for wallet seems unhelpful.
+Expected Result    Either for the site to redirect me to the exte...
+Repeatable?                                                      Yes
+Blocker?                                                          No
+Test Owner                                           Matthew Bellman
+Name: 1158, dtype: object
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --find --collection Collection2 --user 'Sergio Garcia' --select middle 
+Test #                                                             2
+Build #                                                    10/8/2024
+Category                                                        Game
+Test Case              user case:  not enough ways to counter enemy
+Expected Result    there is more ways to counteract situations su...
+Repeatable?                                                      yes
+Blocker?                                                          no
+Test Owner                                             Sergio Garcia
+Name: 1214, dtype: object
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --find --collection Collection2 --user 'Denise Pacheco' --select last  
+Test #                                                             4
+Build #                                                   10/12/2024
+Category                                         Arena/UI/EndersGate
+Test Case          Improvement: The scroll bar should stop at the...
+Expected Result        Scroller stops after last card is fully shown
+Actual Result               Scroller bar goes far past the last item
+Repeatable?                                                      yes
+Blocker?                                                          no
+Test Owner                                            Denise Pacheco
+Name: 1535, dtype: object
+PS C:\Users\Robert\Documents\CSUN\Classes\Year 7\Sem 1\Comp467\Project2> python Project2.py --find --collection Collection2 --user 'Kevin Chaja' --export
+                                                 Test #                                Build #                                         Category  ... Repeatable?     Blocker?                   Test Owner
+61                                                    1                              3/18/2024                                               UI  ...         Yes           No                  Kevin Chaja
+62                                                    2                              3/18/2024                                               UI  ...         Yes          Yes                  Kevin Chaja
+63                                                    3                              3/18/2024                                               UI  ...          No           No                  Kevin Chaja
+307                                                   0                                3/16/24                                        Adventure  ...         yes           no                  Kevin Chaja
+308                                                   1                                3/16/24                                Adventure/ Select  ...         yes           no                  Kevin Chaja
+309                                                   2                                3/16/24                                Adventure/ Select  ...         yes           no                  Kevin Chaja
+325   | 0 | 1.0  | Login/UI/Game/Main | Clicking "Ex...                              Feature A                              Functionality check  ...          no  Kevin Chaja                      3/17/24
+326   | 1 | 1.0  | Login/UI/Game/Main | Timers durat...                              Feature B                              Integration Testing  ...          no  Kevin Chaja                      3/18/24
+327   | 2 | 1.0  | Gameplay  | Player Movement  | Pl...                                    N/A                                    Response Time  ...          no  Kevin Chaja                      3/19/24
+328   | 3 | 1.0  | Graphics  | Texture Rendering  | ...                                    N/A                                   Authentication  ...          no  Kevin Chaja                      3/20/24
+329   | 4 | 1.0  | Quest System  | Quest Completion ...                                    N/A                                   User Interface  ...          no  Kevin Chaja                      3/21/24
+330   | 5 | 1.0  | Quest System  | Quest Completion ...                             Navigation                                Page loading time  ...          No  Kevin Chaja                      3/22/24
+394                                                   0  Use date you \n tested on\n 2/19/2024                          Login/UI/Game/Main Page  ...      yes/no       Yes/no  Your name\n ex: Kevin Chaja
+636                                                   1                                 3/8/24                                   Authenticating  ...          no          Yes                  Kevin Chaja
+637                                                   2                                 3/8/24                                           Log in  ...          no          Yes                  Kevin Chaja
+638                                                   3                                 3/8/24                                           Log in  ...         yes          yes                  Kevin Chaja
+788                                                   1                              2/27/2024  Login/UI/Game/FindMatch  Login/UI/Game/training  ...         Yes          Yes                  Kevin Chaja
+789                                                   2                              2/25/2024                         Login/UI/Game/Build Deck  ...         Yes           No                  Kevin Chaja
+790                                                   3                              2/25/2024                           Login/UI/Game/Tutorial  ...         Yes           No                  Kevin Chaja
+791                                                   4                              2/27/2024                            Login/UI/Game/Friends  ...         Yes          Yes                  Kevin Chaja
+1069                                                  1                             2024-02-24                                               UI  ...         yes           no                  Kevin Chaja
+1070                                                  2                             2024-02-24                                        Main Page  ...         yes           no                  Kevin Chaja
+1071                                                  3                             2024-02-24                                             Game  ...         yes          yes                  Kevin Chaja
+1072                                                  4                             2024-02-24                                            Login  ...         yes           no                  Kevin Chaja
+1073                                                  5                             2024-02-24                                             Game  ...         yes          yes                  Kevin Chaja
+1074                                                  6                             2024-02-24                                               UI  ...         yes           no                  Kevin Chaja
+1075                                                  7                             2024-02-24                                               UI  ...         yes           no                  Kevin Chaja
+1131                                                  1                                   2/25                                        Main Page  ...         Yes          Yes                  Kevin Chaja
+1132                                                  2                                   2/25                                            Login  ...         Yes          Yes                  Kevin Chaja
+1419                                                  1                             10/15/2024                                      Improvement  ...         yes           no                  Kevin Chaja
+1420                                                  2                             10/15/2024                                      Improvement  ...         yes           no                  Kevin Chaja
+1421                                                  3                             10/15/2024                                          Balance  ...         yes           no                  Kevin Chaja
+
+[32 rows x 9 columns]

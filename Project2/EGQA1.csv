@@ -1,0 +1,15 @@
+Test #,Build #,Category,Test Case,Expected Result,Actual Result,Repeatable?,Blocker?,Test Owner
+1,10/8/2024,UI,Cards are difficult to read in both your hand as well as the zoom-in on the right. ,,,,,Robert Stevenson
+2,10/8/2024,UI,"When accepting deck builder tutorial, Luna covers the button to go to the deck builder and makes it hard to see.",,,,,Robert Stevenson
+3,10/8/2024,Main Page,Buttons to go back from Adventure and go home do not work in Adventure,To go back to home page,Stuck in adventure,Yes,Yes,Robert Stevenson
+4,10/8/2024,UI,Name change doesn't apply,Name change to apply to UI when in arena,Name is still default one,Yes,No,Robert Stevenson
+5,10/8/2024,Login,Name change doesn't apply,Name change to apply to UI when logging in,Name is still default one,Yes,No,Robert Stevenson
+6,10/8/2024,UI,Starting animation that plays when starting a match texture is broken.,Texture not broken,Texture has holes and ,Yes,No,Robert Stevenson
+7,10/8/2024,Text Chat,Copying and pasting a million words locks freezes the game. Copy/Paste Used: https://www.damienelliott.com/1-million-words-ready-to-copy-and-paste-lorem-ipsum/,To not allow large amount of text,Allows and freezes,Yes,Yes,Robert Stevenson
+8,10/8/2024,Main Page,X button in settings does not work,Exit Settings page,Settings page stays open,Yes,No,Robert Stevenson
+9,10/8/2024,Main Page,X button in text area of friend tab does not work,Clear text in text area,Text remains,Yes,No,Robert Stevenson
+10,10/8/2024,Main Page,Copy & Paste million words into text area of friends tab freezes game,Character Limit,Pastes and freezes,Yes,Yes,Robert Stevenson
+11,10/8/2024,UI,Deck size number seems blurry,,,,,Robert Stevenson
+12,10/8/2024,Gameplay,Champion has death effect to deal damage,Game should pause until it is resolved as it benefits whoever is faster ex: They destroyed one of my champions before I could destroy that card with death effect.,They can continue their turn while death effect is still being chosen.,,,Robert Stevenson
+13,10/8/2024,Gameplay,Card history during match does not say what card was placed.,Could be more descriptive to follow what happends in hectic moments,,,,Robert Stevenson
+14,10/8/2024,UI,Hard to see health amount when bar reduced past the number,,,,,Robert Stevenson
